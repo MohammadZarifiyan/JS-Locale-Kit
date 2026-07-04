@@ -1,0 +1,20 @@
+{
+  "name": "js-locale-kit",
+  "description": "A lightweight JavaScript locale management utility for handling locale aliases, identifiers, and nested translation access with dot-notation support.",
+  "version": "1.0.0",
+  "keywords": ["locale"],
+  "author": "Mohammad Zarifiyan",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": false,
+  "type": "module",
+  "exports": "./index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohammadZarifiyan/js-locale-kit.git"
+  },
+  "files": [
+    "index.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
